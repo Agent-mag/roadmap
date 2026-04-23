@@ -1,0 +1,36 @@
+name: Feature Proposal
+description: Propose a new feature, tool, or improvement
+labels: ["proposal"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want built?
+      description: Be specific. What would this look like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does this matter?
+      description: What problem does it solve? Who benefits?
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - New skill
+        - New tool
+        - Platform feature
+        - Integration
+        - Improvement to existing feature
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: willing
+    attributes:
+      label: Would you build it?
+      description: Are you willing to contribute code/config for this? Or are you requesting the team build it?
